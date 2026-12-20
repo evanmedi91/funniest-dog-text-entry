@@ -18,6 +18,7 @@ def send():
     path = os.path.join(folder, "entry.txt")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(MESSAGE)
+    # 112 characters, inside the 160-character gate for the text.
     os.chmod(path, 0o644)
 
 
